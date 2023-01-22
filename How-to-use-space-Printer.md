@@ -21,7 +21,8 @@ https://apps.apple.com/am/app/hp-smart/id469284907
 Быстро отправлять на печать из меню шаринга можно с помощью:
 https://play.google.com/store/apps/details?id=com.hp.android.printservice&hl=en&gl=US
 
-Для яблочников работает AirPrint
+Для яблочников работает AirPrint. Но можно и через утилиту HP Smart:
+https://apps.apple.com/us/app/hp-smart-for-desktop/id1474276998?mt=12
 
 ### Через direct wifi самого принтера
 Пароль такой же как и от wifi спейса
