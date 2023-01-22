@@ -32,3 +32,6 @@ https://apps.apple.com/us/app/hp-smart-for-desktop/id1474276998?mt=12
 
 Драйвера для всех ОС:
 https://support.hp.com/us-en/drivers/selfservice/hp-laser-mfp-130-printer-series/24494378/model/24494382
+
+Настройки лежат в веб-морде https://192.168.1.172/
+Креды дефолтные (admin - admin)
